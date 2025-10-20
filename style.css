@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+  color: #000;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.logo span {
+  color: #777;
+  font-weight: 400;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+.login-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 50px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.hero-text h2 {
+  font-size: 24px;
+  margin: 0;
+  color: #555;
+}
+
+.hero-text p {
+  color: #444;
+  margin: 20px 0;
+  line-height: 1.5;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.shop-btn, .contact-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.shop-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+}
+
+.contact-btn {
+  background-color: transparent;
+  border: 1px solid #000;
+  color: #000;
+}
+
+/* HERO IMAGE BLOCKS */
+.hero-image {
+  display: grid;
+  grid-template-columns: repeat(2, 120px);
+  grid-template-rows: repeat(2, 120px);
+  gap: 15px;
+}
+
+.block {
+  width: 120px;
+  height: 120px;
+  border-radius: 15px;
+}
+
+/* COLORS */
+.pink { background-color: #f8c8dc; }
+.blue { background-color: #4aa3ff; }
+.yellow { background-color: #ffd666; }
+.green { background-color: #6cf0b8; }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+  .hero-text {
+    max-width: 100%;
+    text-align: center;
+  }
+  .hero-image {
+    margin-top: 30px;
+    grid-template-columns: repeat(2, 100px);
+    grid-template-rows: repeat(2, 100px);
+  }
+}
